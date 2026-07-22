@@ -1,0 +1,127 @@
+*{
+font-family: "Anton", sans-serif;
+font-weight: 400;
+font-style: normal;
+}
+
+.qualification-container {
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.qualification-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.qualification-subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.education-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  background-color: #ccc;
+  top: 0;
+  bottom: 0;
+  left: 60%;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  width: 50%;
+}
+
+.timeline-item.left {
+  left: 0%;
+}
+
+.timeline-item.right {
+  left: 60%;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  right: -9px;
+  width: 16px;
+  height: 16px;
+  background-color: #555;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.timeline-item.right::before {
+  left: -9px;
+  right: auto;
+}
+
+.timeline-content {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+.timeline-content h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.timeline-content p {
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+
+
+.typing {
+  font-size: 2rem;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  /* border-right: 3px solid black; this creates the | */
+  width: 0;
+  animation: typing 3s steps(17, end) forwards, blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 17ch } /* exact letters (Software Developer = 17) */
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+
+
